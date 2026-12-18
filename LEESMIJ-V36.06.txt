@@ -1,0 +1,2 @@
+V36.06 – meldingen en klantenbeheer
+Geen nieuwe SQL nodig. Maak vooraf een externe back-up. Upload de appbestanden, niet de SQL, LEESMIJ-bestanden of SHA256SUMS.txt. Klanten met historie of machines worden gearchiveerd; overige klanten verwijderd. Test op beide accounts.

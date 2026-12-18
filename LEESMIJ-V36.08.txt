@@ -1,0 +1,5 @@
+V36.08 - Updateherstel
+Upload de twaalf appbestanden, niet de LEESMIJ-bestanden, SQL of SHA256SUMS.
+Geen databasewijzigingen. Bewaar V36.07 en een externe backup.
+Op inlogscherm en instellingen: App-update en herstel. Controle toont actieve en online versie. Veilig vernieuwen vraagt een netwerkversie op zonder lokale opslag te wissen. Sluit andere appvensters vooraf.
+Technisch: 31 inline scripts en serviceworker syntax gecontroleerd; OCR hashes gecontroleerd. Live browsertest geblokkeerd door testomgeving; praktijktest vereist.

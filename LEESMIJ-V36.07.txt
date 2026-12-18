@@ -1,0 +1,1 @@
+V36.07 herstelupdate. Geen SQL-wijzigingen. Bewaar externe backups. Test inloggen, uitloggen, accountwissel, meldingen en klantenbeheer. Upload alleen appbestanden. Browser- en Supabase-praktijktest vereist.

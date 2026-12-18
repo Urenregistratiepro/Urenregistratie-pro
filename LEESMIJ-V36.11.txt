@@ -1,0 +1,3 @@
+V36.11 – centraal versiebeheer
+Upload de 12 reguliere appbestanden. SQL en LEESMIJ niet uploaden. Geen databasewijzigingen.
+32 inline scripts afzonderlijk en gezamenlijk gecontroleerd; serviceworker syntax, OCR hashes en releaseconsistentie geslaagd. Live browser geblokkeerd door testomgeving. Synchronisatie nog niet live getest.

@@ -1,0 +1,9 @@
+V36.04 – persoonlijke online back-ups
+1. Maak een lokale uren- en scannerback-up in V36.03.
+2. Open Supabase SQL Editor en voer cloud-backup-setup.sql één keer uit. Gebruik een nieuwe query. De SQL maakt een aparte tabel; bestaande tabellen worden niet gewijzigd.
+3. Controleer RLS en test met twee testaccounts en fictieve gegevens voordat echte gegevens worden geüpload. Anoniem lezen/schrijven en lezen/schrijven namens een ander account moeten worden geweigerd. Gebruik geen service_role sleutel in de app.
+4. Upload de normale appbestanden naar GitHub (index.html, sw.js, version.json, changelog.json en bestaande assets). SQL en dit leesmij-bestand hoeven niet op GitHub.
+5. Installeer de update. Log in, open Instellingen, Online back-ups, koppel dit apparaat uitsluitend als alle lokale gegevens van jou zijn. Maak een handmatige back-up. Haal herstelpunten op en controleer datum en aantal.
+6. Schakel desgewenst dagelijkse online back-ups in. Deze lopen alleen als de app geopend is, online is en ingelogd is. Maximaal één dagelijkse back-up per account per dag. Maximaal 20 herstelpunten per account; oudere worden automatisch verwijderd na een nieuwe insert. Lege urenback-ups worden geweigerd. Maximaal circa 900 KB per upload.
+7. Herstellen gebruikt de bestaande lokale herstelfunctie met vooraf een lokaal herstelpunt. Test uitsluitend met fictieve gegevens of na een externe back-up.
+Beperkingen: geen synchronisatie, geen lokale accountisolatie, geen automatische ontkoppeling, geen end-to-end-versleuteling van cloudback-ups. Gebruik geen gedeeld apparaat. SQL en live Supabase niet uitgevoerd door de bouwer. Gratis quota niet live gecontroleerd.

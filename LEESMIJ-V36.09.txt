@@ -1,0 +1,7 @@
+V36.09 – testversie. Synchronisatie standaard uit.
+1. Maak externe uren- en scannerbackup. Bewaar V36.08.
+2. Voer sync-setup-v36.09.sql uit in Supabase SQL Editor. Bestaande backuptabel blijft intact.
+3. Upload uitsluitend de 12 appbestanden naar GitHub (geen SQL, LEESMIJ of SHA256SUMS).
+4. Test eerst met testaccount: synchronisatie inschakelen, Nu synchroniseren, tweede apparaat koppelen via Nu synchroniseren. Controleer toevoegen, wijzigen, verwijderen en offline terugkeer.
+5. Bij conflict stopt synchronisatie; lokale en cloudversie blijven bestaan. Handmatig samenvoegen is nog niet ingebouwd. Nu synchroniseren biedt cloudexport bij conflict.
+6. Geen live database- of browsertest uitgevoerd. Gebruik niet voor primaire administratie voordat praktijktesten slagen. Max 900 KB per synchronisatie. Sluit andere vensters op hetzelfde apparaat.

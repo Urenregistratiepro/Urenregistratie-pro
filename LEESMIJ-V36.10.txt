@@ -1,0 +1,1 @@
+V36.10 herstelupdate op V36.09. Dubbele globale stats-declaratie hernoemd; dagelijkse backupstatus vroeg geïnitialiseerd. Geen nieuwe SQL uitvoeren. Bij geblokkeerde oude update: open index.html?check=3610 in normale browser. Maak eerst externe backup. Synchronisatie eerst met testaccount. Live browsertest geblokkeerd door omgeving.
